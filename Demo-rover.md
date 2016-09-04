@@ -1,0 +1,1 @@
+The demo rover can be remotely controlled via either a PC running our LabVIEW code and communicating with Mindstorms through a Bluetooth connection or directly by a PlayStation3 &copy; DualShock3 &copy; controller paired with Mindstorms running a Python script on [EV3Dev](http://www.ev3dev.org/), Debian-based linux for Lego Mindstorms.
